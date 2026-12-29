@@ -155,7 +155,7 @@ Agents facilitate the interaction from clients with canisters on the Internet Co
 
 ### Ruby
 
-- ⚠️ UNMAINTAINED ⚠️ [ic_agent](https://github.com/tuminfei/ic_agent) - Basic modules to interact with the IC using Ruby.
+- [ic_agent](https://github.com/tuminfei/ic_agent) - Ruby SDK for calling canisters, encoding and decoding Candid, and verifying certified responses.
 
 ### Elixir
 
