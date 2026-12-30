@@ -506,6 +506,7 @@ For Unreal Engine-compatible client libraries, see [C++ agents](#C++).
 ## Dashboards, Explorers and Registries
 
 - [Canlista](https://k7gat-daaaa-aaaae-qaahq-cai.ic0.app/) - Canister registry.
+- [Chain.Love](https://chain.love/) - Open-source directory for discovering and comparing RPC providers, indexers, explorers, bridges, wallets and other Web3 infrastructure services across networks.
 - [Cyql](https://n7ib3-4qaaa-aaaai-qagnq-cai.raw.ic0.app/) - Curated project registry.
 - [ICLighthouse Explorer](https://637g5-siaaa-aaaaj-aasja-cai.raw.ic0.app/) - Explorer.
 - [Bitcorn Explorer](https://suemn-5aaaa-aaaap-qb62q-cai.icp0.io/) - Explorer.
